@@ -24,4 +24,4 @@ Designed to be clean, modern, and mobile-friendly .
 ---
 
    ```bash
-   git clone https://github.com/YourUsername/login-signup-page.git
+   git clone https://github.com/abinayamuniyan/login-signup-page.git
